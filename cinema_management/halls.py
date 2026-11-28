@@ -31,6 +31,10 @@ def add_hall(halls):
     print(f"Зал '{name}' успешно добавлен!")
 
 
+
+
+
+
 def show_halls(halls):
     if not halls:
         print("Список залов пока пуст.")
