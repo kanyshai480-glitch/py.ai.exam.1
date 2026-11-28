@@ -1,6 +1,11 @@
+<<<<<<< HEAD
 __pycache_/
 *.py[cod]
 .venv/
 venv/
 .env
 .DS_Store
+=======
+venv
+
+>>>>>>> d03c2cf (Add movies and bookings changes)
