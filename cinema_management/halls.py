@@ -51,3 +51,6 @@ def show_halls(halls):
             f"Вместимость: {capacity} мест"
         )
 
+def count_halls(halls):
+    print("Количество залов:", len(halls))
+
